@@ -172,9 +172,9 @@ def sparkle(x: float, y: float, s: float, delay: float, color: str = PEACH) -> s
 # ---------------------------------------------------------------- header
 W, H = 1200, 360
 PHRASES = [
-    "Forward Deployed Engineer",
-    "Writes TypeScript, JavaScript & Go",
-    "Builds ideas in public",
+    "Full-Stack Software Engineer",
+    "TypeScript, React, Node.js & Python",
+    "Builds open-source LLM tools",
     "Ships code for freight-tech",
     "Personal chef to a Siamese cat",
 ]
@@ -349,7 +349,7 @@ def header_svg() -> str:
     mono_text = "".join(PHRASES) + "~/nadeem$ whoami>" + "ideabuildshiprepeat" + "NA" + "SHIP TOcontents: 1 cat" + "remote · India"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
   <title id="t">Nadeem Ashraf</title>
-  <desc id="d">Forward Deployed Engineer at a freight-tech startup. Writes TypeScript, JavaScript and Go, builds ideas in public, and lives with a Siamese cat named Rumi, shown sitting in a shipping box.</desc>
+  <desc id="d">Full-stack software engineer in freight-tech. Works in TypeScript, React, Node.js and Python, builds open-source tools, and lives with a Siamese cat named Rumi, shown sitting in a shipping box.</desc>
   <style>{fonts_css(display_text, mono_text)}{BASE_CSS}</style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
