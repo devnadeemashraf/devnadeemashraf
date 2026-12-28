@@ -36,15 +36,6 @@ const nadeem = {
 } as const;
 ```
 
-## 🏷️ Proof of Delivery
-
-A few things from the day job:
-
-- 🌳 Built the decision-tree API that broker systems call **1M+ times a day**, with peaks near 4M. Caching serves 85% of those calls.
-- ⚡ Cut a rule builder's render of 1,000+ conditions from **9 s to 350 ms**.
-- 🧩 Built Chrome extensions used daily by **30+ customers**, saving 100+ manual hours a week.
-- 🎨 Replaced **25+ duplicated components** with one design system, from Figma to shared package.
-
 ## 🚚 Live Tracking Board
 
 | 📦 Shipment | 📝 What's inside | 📍 Status |
