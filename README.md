@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nadeemashraf.cyou"><img src="https://img.shields.io/badge/Portfolio-nadeemashraf.cyou-FFC58A?style=for-the-badge&labelColor=0B1020" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nadeemashraf06/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0B1020" alt="LinkedIn" /></a>
   <a href="mailto:official.nadeemashraf@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F97316?style=for-the-badge&labelColor=0B1020" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-India%20%C2%B7%20Remote-38BDF8?style=for-the-badge&labelColor=0B1020" alt="Based in India, working remotely" />
@@ -49,6 +50,8 @@ const nadeem = {
 | Free time | Mostly theoretical | 🔴 Held at customs by a Siamese cat |
 
 **Smaller parcels, first built at work:** [schemafied](https://github.com/devnadeemashraf/schemafied), a Python schema validator [on PyPI](https://pypi.org/project/schemafied/), and [depman](https://github.com/devnadeemashraf/depman), a dependency checker in Go.
+
+> 📌 The longer stories, with the decisions and trade-offs, are on [my portfolio](https://nadeemashraf.cyou/projects).
 
 ## 🧰 What's in the Cargo Hold
 
